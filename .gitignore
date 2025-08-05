@@ -1,4 +1,6 @@
+# -----------------------------------
 # Logs
+# -----------------------------------
 logs
 *.log
 npm-debug.log*
@@ -7,21 +9,45 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# -----------------------------------
+# Dependency directories
+# -----------------------------------
+/node_modules/
+
+# -----------------------------------
+# Build outputs
+# -----------------------------------
+/dist
+/dist-ssr
+/.vite
+/build
+
+# -----------------------------------
+# Environment variables
+# -----------------------------------
+.env
+.env.*.local
 *.local
 
-# Editor directories and files
-.vscode/*
+# -----------------------------------
+# System files
+# -----------------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------------
+# IDE / Editor settings
+# -----------------------------------
+.vscode/
 !.vscode/extensions.json
 .idea
-.DS_Store
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
 
-.env
-
+# -----------------------------------
+# Misc
+# -----------------------------------
+*.log
