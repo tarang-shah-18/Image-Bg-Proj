@@ -1,22 +1,18 @@
 import { createContext, useState } from "react";
 import { toast } from "react-toastify";
 import { useNavigate } from "react-router-dom";
-import axios from "axios";
+import api from "../lib/axios"; 
 
 export const AppContext = createContext();
 
 const AppContextProvider = ({ children }) => {
   const navigate = useNavigate();
 
-  // App-level states
   const [image, setImage] = useState(null);
   const [resultImage, setResultImage] = useState(null);
   const [uploadProgress, setUploadProgress] = useState(0);
   const [isUploading, setIsUploading] = useState(false);
 
-  const backendUrl = "http://localhost:4000";
-
-  // Background Removal function
   const removeBg = async (imageFile) => {
     try {
       setImage(imageFile);
@@ -28,8 +24,8 @@ const AppContextProvider = ({ children }) => {
       const formData = new FormData();
       formData.append("image_file", imageFile);
 
-      const { data } = await axios.post(
-        `${backendUrl}/api/images/remove-bg`,
+      const { data } = await api.post(
+        "/images/remove-bg",
         formData,
         {
           headers: {
@@ -63,9 +59,7 @@ const AppContextProvider = ({ children }) => {
     }
   };
 
-  // Context value
   const value = {
-    backendUrl,
     removeBg,
     image,
     setImage,
