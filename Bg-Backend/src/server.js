@@ -3,7 +3,7 @@ import cors from "cors";
 import dotenv from "dotenv";
 import imageRouter from "./routes/imageRoute.js";
 import path from "path"
-import { connectDB } from "../Bg-Backend/config/db.js"
+import { connectDB } from "./config/db.js"
 
 dotenv.config();    
 

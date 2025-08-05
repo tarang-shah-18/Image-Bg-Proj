@@ -1,0 +1,21 @@
+{
+  "name": "image-bg-proj",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm install --prefix Bg-Backend && npm install --prefix Bg-Frontend && npm run build --prefix Bg-Frontend",
+    "start": "npm run start --prefix Bg-Backend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TarangShah18/Image-Bg-Proj.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TarangShah18/Image-Bg-Proj/issues"
+  },
+  "homepage": "https://github.com/TarangShah18/Image-Bg-Proj#readme",
+  "description": ""
+}
